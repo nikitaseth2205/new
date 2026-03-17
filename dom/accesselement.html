@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Access element</title>
+</head>
+<body>
+  <p id="demo">Hello</p>
+  <button onclick="accessElement()">Access</button>
+<script>
+function accessElement(){
+  const text = document.getElementById("demo");
+  text.innerHTML = "bye";
+  console.log(text);
+}
+</script>  
+</body>
+
+</html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>query selector</title>
+</head>
+<body>
+  <p>first paragraph</p>
+  <button onclick ="getpara()">Click me</button>
+  <script>
+    function getpara(){
+      const text = document.querySelector("p");
+      text.innerHTML = "hi , my name is nikita"
+    }
+  </script>
+</body>
+</html>
